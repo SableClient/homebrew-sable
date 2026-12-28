@@ -1,9 +1,9 @@
 cask 'sable' do
   arch arm: 'arm64', intel: 'x64'
 
-  version '26.12.3'
-  sha256 arm:   '3d37aad15cc82acc56de66e53fb0952f7287f45454568c84b7ff1e3b9c5f2f46',
-         intel: '13398b28ed55d05c47a598911c591d3d8dcd6b02c56f4ca3bbafaba6861427cc'
+  version '26.12.5'
+  sha256 arm:   '594a6bf64a0c49dee912f2283215de0feecb468c2dcbfe49c259a597997cd8b6',
+         intel: '21dea35dc4dcfbc1dddc5a8f0dc311966b0a8865611e8a22fc8faddf26cc793c'
 
   url "https://git.sable.moe/SableClient/sable-next/releases/download/v#{version}/sable-#{version}-#{arch}.dmg"
   name 'Sable'
