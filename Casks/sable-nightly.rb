@@ -1,8 +1,8 @@
 cask 'sable-nightly' do
   arch arm: 'arm64'
 
-  version '26.12.6-nightly.29.1923.g117eca'
-  sha256 arm:   '659bed3d90a13663462f9e971e76a35067fd8c6f14b7e9244db3b1b4fe08114a'
+  version '26.12.6-nightly.30.1427.g3b22b9'
+  sha256 arm:   '80f7b8599ed3c2db224353fb6a2f031d6477846488cc107e9aa61e52910f0ab4'
 
   url "https://git.sable.moe/SableClient/sable-next/releases/download/nightly-#{version}/sable-#{version}-#{arch}.dmg"
   name 'Sable Nightly'
